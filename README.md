@@ -27,6 +27,9 @@ only — no pip dependencies for the core tool.**
   directly on top of the same CLI handlers; no duplicated logic.
 - **Device inspection** — list connected devices, dump device info, show a
   quick banner summary.
+- **Solid block banner** — renders ASCII text as a solid Unicode block banner
+  (`█`) using a built-in 5×7 bitmap font; `solid`, `shade`, and `outline`
+  styles. Stdlib only: `python3 banner.py "ADBX"`.
 - **Package management** — list apps (all / third-party), resolve human-readable
   app labels, install/uninstall helpers via `pm`.
 - **Activity manager** — start activities, inspect current focus, and other
